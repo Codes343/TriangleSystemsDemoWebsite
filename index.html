@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Triangle Systems — Pittsburgh's premier financial document printing and mailing partner since 1975. Coupon payment books, billing statements, MICR printing, and intelligent mail production." />
+  <meta name="keywords" content="financial printing Pittsburgh, MICR printing, payment books, billing statements, coupon books, mailing services, Triangle Systems" />
+  <title>Triangle Systems | Precision Printing &amp; Mail Solutions Since 1975</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/SplitText.min.js"></script>
+
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Page Loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+          <polygon points="24,4 44,40 4,40" stroke="#C4922A" stroke-width="2" fill="none" class="loader-tri"/>
+        </svg>
+      </div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+      <span class="loader-text">Triangle Systems</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Triangle Systems Home">
+        <svg width="36" height="36" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <polygon points="24,4 44,42 4,42" stroke="#C4922A" stroke-width="2.5" fill="none"/>
+          <polygon points="24,14 36,38 12,38" fill="#C4922A" opacity="0.15"/>
+        </svg>
+        <div class="nav-logo-text">
+          <span class="nav-logo-name">Triangle Systems</span>
+          <span class="nav-logo-tagline">Since 1975</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#industries" class="nav-link">Industries</a></li>
+        <li><a href="#portfolio" class="nav-link">Work</a></li>
+        <li><a href="#process" class="nav-link">Process</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tel:4129379656" class="nav-phone" aria-label="Call us at (412) 937-9656">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.12 1.27a2 2 0 012-2.17h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 6.91a16 16 0 006 6l.27-.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          (412) 937-9656
+        </a>
+        <a href="#contact" class="btn btn-gold btn-sm magnetic">Get a Quote</a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="nav-mobile" id="nav-mobile" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#industries">Industries</a></li>
+        <li><a href="#portfolio">Work</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-gold btn-full">Request a Quote</a>
+      <a href="tel:4129379656" class="mobile-phone">(412) 937-9656</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════ HERO ═══════════════ -->
+  <section class="hero" id="hero" aria-label="Hero">
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="hero-badge-dot"></span>
+        Pittsburgh's Trusted Printing Partner Since 1975
+      </div>
+
+      <h1 class="hero-title">
+        <span class="hero-line" data-splitting>Precision Printing</span>
+        <span class="hero-line italic" data-splitting>for Financial</span>
+        <span class="hero-line" data-splitting>Institutions.</span>
+      </h1>
+
+      <p class="hero-subtitle reveal-up">
+        High-volume billing statements, payment books, MICR check printing, and&nbsp;intelligent
+        mail production — delivered with the accuracy your institution demands.
+      </p>
+
+      <div class="hero-cta reveal-up">
+        <a href="#contact" class="btn btn-gold btn-lg magnetic">
+          <span>Request a Quote</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#services" class="btn btn-ghost btn-lg magnetic">
+          <span>Explore Services</span>
+        </a>
+      </div>
+
+      <div class="hero-stats reveal-up" aria-label="Company highlights">
+        <div class="hero-stat">
+          <span class="hero-stat-num">50+</span>
+          <span class="hero-stat-label">Years in Business</span>
+        </div>
+        <div class="hero-stat-divider" aria-hidden="true"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">24K+</span>
+          <span class="hero-stat-label">Pages Per Hour</span>
+        </div>
+        <div class="hero-stat-divider" aria-hidden="true"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">100%</span>
+          <span class="hero-stat-label">Financial Focused</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-label="Scroll down">
+      <div class="hero-scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+
+    <div class="hero-corner-text" aria-hidden="true">Pittsburgh, PA · EST. 1975</div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ MARQUEE ════════════ -->
+  <div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span>Coupon Payment Books</span><span class="marquee-dot">◆</span>
+        <span>Billing Statements</span><span class="marquee-dot">◆</span>
+        <span>MICR Check Printing</span><span class="marquee-dot">◆</span>
+        <span>Privacy Notice Mailings</span><span class="marquee-dot">◆</span>
+        <span>Intelligent Inserting</span><span class="marquee-dot">◆</span>
+        <span>Mail Production</span><span class="marquee-dot">◆</span>
+        <span>Variable Data Printing</span><span class="marquee-dot">◆</span>
+        <span>Data Processing</span><span class="marquee-dot">◆</span>
+        <span>Coupon Payment Books</span><span class="marquee-dot">◆</span>
+        <span>Billing Statements</span><span class="marquee-dot">◆</span>
+        <span>MICR Check Printing</span><span class="marquee-dot">◆</span>
+        <span>Privacy Notice Mailings</span><span class="marquee-dot">◆</span>
+        <span>Intelligent Inserting</span><span class="marquee-dot">◆</span>
+        <span>Mail Production</span><span class="marquee-dot">◆</span>
+        <span>Variable Data Printing</span><span class="marquee-dot">◆</span>
+        <span>Data Processing</span><span class="marquee-dot">◆</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════ ABOUT ════════════ -->
+  <section class="about section" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-image-wrap">
+            <div class="about-image-main reveal-scale">
+              <div class="about-image-inner">
+                <div class="about-graphic">
+                  <div class="about-graphic-ring r1"></div>
+                  <div class="about-graphic-ring r2"></div>
+                  <div class="about-graphic-ring r3"></div>
+                  <div class="about-graphic-center">
+                    <svg width="64" height="64" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                      <polygon points="24,4 44,42 4,42" stroke="#C4922A" stroke-width="2" fill="none"/>
+                      <polygon points="24,14 36,38 12,38" fill="#C4922A" opacity="0.2"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="about-badge-card reveal-up delay-3">
+              <span class="about-badge-num">1975</span>
+              <span class="about-badge-text">Year Founded</span>
+            </div>
+            <div class="about-badge-card about-badge-card--alt reveal-up delay-4">
+              <span class="about-badge-num">Pittsburgh</span>
+              <span class="about-badge-text">Hometown Proud</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div class="section-label reveal-up">Our Story</div>
+          <h2 class="section-title reveal-up" id="about-heading">
+            Five Decades of <em>Printing Excellence</em>
+          </h2>
+          <p class="about-lead reveal-up">
+            Triangle Systems began in 1975 with a single mission: deliver precision-printed installment payment books to financial institutions that could trust every page, every number, every mailing.
+          </p>
+          <p class="about-body reveal-up">
+            For over fifty years, we've grown alongside Pittsburgh's financial community — expanding from coupon payment books into a full-service financial document printing and mail production operation. Today, we operate one of the region's most capable high-speed printing facilities, equipped with Xerox laser printing systems capable of producing over 24,000 pages per hour.
+          </p>
+          <p class="about-body reveal-up">
+            What hasn't changed is our commitment to the personal, attentive service our clients have relied on for generations. Whether you're a community bank printing monthly statements or a large mortgage servicer mailing thousands of coupon books, every job receives the same level of care, accuracy, and urgency.
+          </p>
+
+          <div class="about-values reveal-up">
+            <div class="about-value">
+              <div class="about-value-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C4922A" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <span>Precision in every print run</span>
+            </div>
+            <div class="about-value">
+              <div class="about-value-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C4922A" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <span>Personalized service for every client</span>
+            </div>
+            <div class="about-value">
+              <div class="about-value-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C4922A" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <span>50+ years of trusted relationships</span>
+            </div>
+            <div class="about-value">
+              <div class="about-value-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C4922A" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <span>Cutting-edge technology, classic values</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-gold magnetic reveal-up">
+            <span>Meet Our Team</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════ STATS ════════════ -->
+  <section class="stats-section" aria-label="Company statistics">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal-up">
+          <span class="stat-num" data-target="50">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Years of Excellence</span>
+          <span class="stat-desc">Serving financial institutions since 1975</span>
+        </div>
+        <div class="stat-item reveal-up delay-1">
+          <span class="stat-num" data-target="24">0</span><span class="stat-suffix">K+</span>
+          <span class="stat-label">Pages Per Hour</span>
+          <span class="stat-desc">High-speed Xerox laser printing capability</span>
+        </div>
+        <div class="stat-item reveal-up delay-2">
+          <span class="stat-num" data-target="100">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Financial Focused</span>
+          <span class="stat-desc">Specialists in financial document production</span>
+        </div>
+        <div class="stat-item reveal-up delay-3">
+          <span class="stat-num" data-target="6">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Core Service Lines</span>
+          <span class="stat-desc">End-to-end print and mail solutions</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════ SERVICES ═══════════ -->
+  <section class="services section" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">What We Do</div>
+        <h2 class="section-title reveal-up" id="services-heading">
+          Complete Print &amp; Mail <em>Solutions</em>
+        </h2>
+        <p class="section-subtitle reveal-up">
+          From data submission to final delivery, we manage every step of the financial document lifecycle with precision and care.
+        </p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Service 1 -->
+        <article class="service-card reveal-up" tabindex="0">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>
+            </svg>
+          </div>
+          <div class="service-card-num" aria-hidden="true">01</div>
+          <h3 class="service-card-title">Coupon Payment Books</h3>
+          <p class="service-card-desc">Precision-printed installment and mortgage payment books for financial institutions. Durable, professional, and customized to your brand standards.</p>
+          <ul class="service-card-list" aria-label="Service includes">
+            <li>Mortgage Payment Books</li>
+            <li>Installment Payment Books</li>
+            <li>HOA Coupon Books</li>
+            <li>Custom Covers &amp; Branding</li>
+          </ul>
+          <div class="service-card-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </article>
+
+        <!-- Service 2 -->
+        <article class="service-card reveal-up delay-1" tabindex="0">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/>
+            </svg>
+          </div>
+          <div class="service-card-num" aria-hidden="true">02</div>
+          <h3 class="service-card-title">Billing Statements</h3>
+          <p class="service-card-desc">Monthly billing statements for the financial community — accurately printed, personalized, and ready for intelligent inserting and mailing.</p>
+          <ul class="service-card-list" aria-label="Service includes">
+            <li>Line of Credit Statements</li>
+            <li>Mortgage Statements</li>
+            <li>Consumer Loan Statements</li>
+            <li>Variable Data Personalization</li>
+          </ul>
+          <div class="service-card-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </article>
+
+        <!-- Service 3 -->
+        <article class="service-card reveal-up delay-2" tabindex="0">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/>
+            </svg>
+          </div>
+          <div class="service-card-num" aria-hidden="true">03</div>
+          <h3 class="service-card-title">MICR Check Printing</h3>
+          <p class="service-card-desc">Secure Magnetic Ink Character Recognition printing for checks and financial instruments. Bank-spec compliant and processed with full data security.</p>
+          <ul class="service-card-list" aria-label="Service includes">
+            <li>MICR Magnetic Ink Printing</li>
+            <li>Bank Specification Compliance</li>
+            <li>Secure Data Handling</li>
+            <li>High-Volume Processing</li>
+          </ul>
+          <div class="service-card-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </article>
+
+        <!-- Service 4 -->
+        <article class="service-card reveal-up" tabindex="0">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+          </div>
+          <div class="service-card-num" aria-hidden="true">04</div>
+          <h3 class="service-card-title">Privacy Notice Mailings</h3>
+          <p class="service-card-desc">Annual privacy and compliance mailings required by federal regulation. We handle the entire workflow — from data processing to postal delivery.</p>
+          <ul class="service-card-list" aria-label="Service includes">
+            <li>Annual Notices &amp; Disclosures</li>
+            <li>Regulatory Compliance</li>
+            <li>Bulk Mail Production</li>
+            <li>USPS Postal Optimization</li>
+          </ul>
+          <div class="service-card-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </article>
+
+        <!-- Service 5 -->
+        <article class="service-card reveal-up delay-1" tabindex="0">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/>
+            </svg>
+          </div>
+          <div class="service-card-num" aria-hidden="true">05</div>
+          <h3 class="service-card-title">Intelligent Inserting</h3>
+          <p class="service-card-desc">Automated, high-speed inserting that matches the right document to the right envelope — every time. Capable of complex multi-insert configurations.</p>
+          <ul class="service-card-list" aria-label="Service includes">
+            <li>Automated Mail Assembly</li>
+            <li>Multi-Document Inserting</li>
+            <li>Insert Verification</li>
+            <li>High-Speed Processing</li>
+          </ul>
+          <div class="service-card-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </article>
+
+        <!-- Service 6 -->
+        <article class="service-card reveal-up delay-2" tabindex="0">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div class="service-card-num" aria-hidden="true">06</div>
+          <h3 class="service-card-title">Mail Production &amp; Delivery</h3>
+          <p class="service-card-desc">Complete end-to-end mailing services including postal presorting, USPS delivery optimization, and first-class mail drop. We get your mail delivered on time.</p>
+          <ul class="service-card-list" aria-label="Service includes">
+            <li>Postal Presorting</li>
+            <li>Postage Optimization</li>
+            <li>USPS Direct Drop</li>
+            <li>Delivery Tracking</li>
+          </ul>
+          <div class="service-card-arrow" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════ INDUSTRIES ═══════════ -->
+  <section class="industries section" id="industries" aria-labelledby="industries-heading">
+    <div class="industries-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">Who We Serve</div>
+        <h2 class="section-title reveal-up" id="industries-heading">
+          Built for the <em>Financial Community</em>
+        </h2>
+        <p class="section-subtitle reveal-up">
+          For fifty years, Triangle Systems has been the trusted print and mail partner of financial institutions across Western Pennsylvania and beyond.
+        </p>
+      </div>
+
+      <div class="industries-grid">
+        <div class="industry-card reveal-up">
+          <div class="industry-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Banks &amp; Credit Unions</h3>
+          <p>Monthly statements, payment books, compliance mailings, and MICR check printing for community and regional financial institutions.</p>
+          <div class="industry-tag">Primary Market</div>
+        </div>
+        <div class="industry-card reveal-up delay-1">
+          <div class="industry-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><line x1="12" y1="2" x2="12" y2="22"/></svg>
+          </div>
+          <h3>Mortgage Companies</h3>
+          <p>Mortgage statement printing, coupon payment books, and large-volume mailing production for mortgage servicers and originators.</p>
+          <div class="industry-tag">Specialized</div>
+        </div>
+        <div class="industry-card reveal-up delay-2">
+          <div class="industry-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <h3>Consumer Finance</h3>
+          <p>Installment loan statements, payment coupons, and automated mail production for consumer lending operations at any scale.</p>
+          <div class="industry-tag">Core Market</div>
+        </div>
+        <div class="industry-card reveal-up delay-3">
+          <div class="industry-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3>HOA Management</h3>
+          <p>Assessment coupon books, dues notices, and bulk compliance mailings for homeowners associations and property managers.</p>
+          <div class="industry-tag">Growing</div>
+        </div>
+        <div class="industry-card reveal-up">
+          <div class="industry-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          </div>
+          <h3>Insurance Companies</h3>
+          <p>Premium billing statements, policy notices, and high-volume compliance mailings for insurance carriers and administrators.</p>
+          <div class="industry-tag">Expanding</div>
+        </div>
+        <div class="industry-card reveal-up delay-1">
+          <div class="industry-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+          </div>
+          <h3>Commercial Lenders</h3>
+          <p>Commercial loan statements, SBA document printing, and business billing mailings for commercial banking and lending operations.</p>
+          <div class="industry-tag">Specialized</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════ PROCESS ═══════════ -->
+  <section class="process section" id="process" aria-labelledby="process-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">How It Works</div>
+        <h2 class="section-title reveal-up" id="process-heading">
+          A Process Built for <em>Zero Errors</em>
+        </h2>
+        <p class="section-subtitle reveal-up">
+          Every job moves through a structured, quality-controlled workflow — from the moment your data arrives to the moment your mail is delivered.
+        </p>
+      </div>
+
+      <div class="process-timeline">
+        <div class="process-line" aria-hidden="true"><div class="process-line-fill"></div></div>
+
+        <div class="process-step reveal-up">
+          <div class="process-step-num" aria-hidden="true">01</div>
+          <div class="process-step-content">
+            <div class="process-step-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </div>
+            <h3>Data Submission</h3>
+            <p>Securely transmit your data files through our encrypted file transfer system. We accept all standard data formats and work with your existing systems.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal-up delay-1">
+          <div class="process-step-num" aria-hidden="true">02</div>
+          <div class="process-step-content">
+            <div class="process-step-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>Data Processing</h3>
+            <p>Our data processing team validates, formats, and prepares your files for production. Every record is verified for accuracy before a single page is printed.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal-up delay-2">
+          <div class="process-step-num" aria-hidden="true">03</div>
+          <div class="process-step-content">
+            <div class="process-step-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            </div>
+            <h3>High-Speed Printing</h3>
+            <p>Your job runs on our high-speed Xerox laser printing systems, producing over 24,000 pages per hour with consistent, publication-quality output.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal-up delay-3">
+          <div class="process-step-num" aria-hidden="true">04</div>
+          <div class="process-step-content">
+            <div class="process-step-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3>Quality Control</h3>
+            <p>Every print run is reviewed against your original data. Page counts are verified, and samples are inspected before any piece moves to inserting.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal-up">
+          <div class="process-step-num" aria-hidden="true">05</div>
+          <div class="process-step-content">
+            <div class="process-step-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/></svg>
+            </div>
+            <h3>Intelligent Inserting</h3>
+            <p>Automated inserting equipment precisely matches each document to its corresponding envelope, including any required inserts or additional documents.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal-up delay-1">
+          <div class="process-step-num" aria-hidden="true">06</div>
+          <div class="process-step-content">
+            <div class="process-step-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12H1l11-9 11 9h-4"/><path d="M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/><path d="M9 22V12h6v10"/></svg>
+            </div>
+            <h3>Mail &amp; Delivery</h3>
+            <p>Finished mail pieces are presorted for postal optimization and delivered directly to USPS — on schedule, with full documentation for your records.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════ PORTFOLIO ═════════════ -->
+  <section class="portfolio section" id="portfolio" aria-labelledby="portfolio-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">Our Work</div>
+        <h2 class="section-title reveal-up" id="portfolio-heading">
+          Trusted by Financial Institutions <em>Across the Region</em>
+        </h2>
+        <p class="section-subtitle reveal-up">
+          A sample of the financial document types we produce — every print run held to the same exacting standard.
+        </p>
+      </div>
+
+      <div class="portfolio-filter reveal-up" role="tablist" aria-label="Filter portfolio">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Work</button>
+        <button class="filter-btn" data-filter="payment" role="tab" aria-selected="false">Payment Books</button>
+        <button class="filter-btn" data-filter="statement" role="tab" aria-selected="false">Statements</button>
+        <button class="filter-btn" data-filter="mailing" role="tab" aria-selected="false">Mailings</button>
+        <button class="filter-btn" data-filter="check" role="tab" aria-selected="false">MICR Printing</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolio-grid">
+
+        <article class="portfolio-item" data-category="payment" aria-label="Mortgage Payment Book">
+          <div class="portfolio-item-visual" style="--hue:215;">
+            <div class="portfolio-doc">
+              <div class="portfolio-doc-header"></div>
+              <div class="portfolio-doc-line"></div>
+              <div class="portfolio-doc-line short"></div>
+              <div class="portfolio-doc-rule"></div>
+              <div class="portfolio-doc-line"></div>
+              <div class="portfolio-doc-line short"></div>
+              <div class="portfolio-doc-coupon">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-item-info">
+            <div class="portfolio-item-tag">Payment Book</div>
+            <h3>Mortgage Coupon Books</h3>
+            <p>Custom-designed payment books for residential mortgage clients with MICR encoded coupon stubs.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="statement" aria-label="Billing Statement">
+          <div class="portfolio-item-visual" style="--hue:180;">
+            <div class="portfolio-doc">
+              <div class="portfolio-doc-header"></div>
+              <div class="portfolio-doc-line"></div>
+              <div class="portfolio-doc-line short"></div>
+              <div class="portfolio-doc-rule"></div>
+              <div class="portfolio-doc-line"></div>
+              <div class="portfolio-doc-line"></div>
+              <div class="portfolio-doc-line short"></div>
+              <div class="portfolio-doc-table">
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-item-info">
+            <div class="portfolio-item-tag">Billing Statement</div>
+            <h3>Consumer Loan Statements</h3>
+            <p>Monthly variable-data billing statements with full account detail and personalized account information.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="check" aria-label="MICR Check Printing">
+          <div class="portfolio-item-visual" style="--hue:35;">
+            <div class="portfolio-doc">
+              <div class="portfolio-doc-header"></div>
+              <div class="portfolio-doc-line short"></div>
+              <div class="portfolio-doc-rule"></div>
+              <div class="portfolio-doc-check-amt"></div>
+              <div class="portfolio-doc-rule"></div>
+              <div class="portfolio-doc-micr">
+                <span>⑆</span><span>123456789</span><span>⑆</span><span>0123</span><span>⑈</span>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-item-info">
+            <div class="portfolio-item-tag">MICR Printing</div>
+            <h3>Business Check Printing</h3>
+            <p>Bank-spec MICR check printing with magnetic ink encoding, compliant with ABA and Federal Reserve standards.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="mailing" aria-label="Privacy Notice Mailing">
+          <div class="portfolio-item-visual" style="--hue:270;">
+            <div class="portfolio-doc">
+              <div class="portfolio-doc-header"></div>
+              <div class="portfolio-doc-line"></div>
+              <div class="portfolio-doc-line short"></div>
+              <div class="portfolio-doc-rule"></div>
+              <div class="portfolio-doc-line"></div>
+              <div class="portfolio-doc-line"></div>
+              <div class="portfolio-doc-line short"></div>
+              <div class="portfolio-doc-line"></div>
+              <div class="portfolio-doc-addr"></div>
+            </div>
+          </div>
+          <div class="portfolio-item-info">
+            <div class="portfolio-item-tag">Compliance Mailing</div>
+            <h3>Annual Privacy Notices</h3>
+            <p>High-volume annual privacy notice mailings with full postal optimization and USPS Intelligent Mail barcode.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="payment" aria-label="Installment Payment Book">
+          <div class="portfolio-item-visual" style="--hue:140;">
+            <div class="portfolio-doc">
+              <div class="portfolio-doc-header"></div>
+              <div class="portfolio-doc-line"></div>
+              <div class="portfolio-doc-rule"></div>
+              <div class="portfolio-doc-coupon">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="portfolio-doc-rule"></div>
+              <div class="portfolio-doc-coupon">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-item-info">
+            <div class="portfolio-item-tag">Payment Book</div>
+            <h3>Installment Loan Books</h3>
+            <p>Multi-coupon installment payment books for auto, personal, and commercial loan products with perforation stubs.</p>
+          </div>
+        </article>
+
+        <article class="portfolio-item" data-category="statement" aria-label="Line of Credit Statement">
+          <div class="portfolio-item-visual" style="--hue:0;">
+            <div class="portfolio-doc">
+              <div class="portfolio-doc-header"></div>
+              <div class="portfolio-doc-line"></div>
+              <div class="portfolio-doc-line short"></div>
+              <div class="portfolio-doc-rule"></div>
+              <div class="portfolio-doc-table">
+                <div></div><div></div><div></div>
+                <div></div><div></div><div></div>
+              </div>
+              <div class="portfolio-doc-rule"></div>
+              <div class="portfolio-doc-line short"></div>
+            </div>
+          </div>
+          <div class="portfolio-item-info">
+            <div class="portfolio-item-tag">Statement</div>
+            <h3>Line of Credit Statements</h3>
+            <p>Detailed HELOC and line of credit statements with transaction history, payment information, and regulatory disclosures.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════ WHY CHOOSE ════════════ -->
+  <section class="why-choose section" aria-labelledby="why-heading">
+    <div class="why-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-content">
+          <div class="section-label reveal-up">Why Triangle Systems</div>
+          <h2 class="section-title reveal-up" id="why-heading">
+            The Standard Others<br><em>Measure Against</em>
+          </h2>
+          <p class="why-body reveal-up">
+            In financial document printing, accuracy isn't optional — it's everything. One wrong number on a billing statement or a mismatched payment coupon creates real problems for your clients and your institution. We've built our entire operation around eliminating that risk.
+          </p>
+          <a href="#contact" class="btn btn-gold magnetic reveal-up">
+            <span>Start a Conversation</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="why-features">
+          <div class="why-feature reveal-up">
+            <div class="why-feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C4922A" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <h3>50+ Years, Zero Shortcuts</h3>
+              <p>Five decades of experience building the expertise and processes that financial institutions depend on.</p>
+            </div>
+          </div>
+          <div class="why-feature reveal-up delay-1">
+            <div class="why-feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C4922A" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h3>Secure Data Handling</h3>
+              <p>Your clients' financial data is handled with strict security protocols and confidentiality you can trust.</p>
+            </div>
+          </div>
+          <div class="why-feature reveal-up delay-2">
+            <div class="why-feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C4922A" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div>
+              <h3>High-Volume Capacity</h3>
+              <p>24,000+ pages per hour printing capacity means we can turn your largest jobs around on time, every time.</p>
+            </div>
+          </div>
+          <div class="why-feature reveal-up delay-3">
+            <div class="why-feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C4922A" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <div>
+              <h3>Personal Attention</h3>
+              <p>Small jobs get the same care as large ones. You'll always have a direct contact who knows your account.</p>
+            </div>
+          </div>
+          <div class="why-feature reveal-up">
+            <div class="why-feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C4922A" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <div>
+              <h3>Regulatory Compliance</h3>
+              <p>We stay current with USPS, Federal Reserve, and financial regulatory requirements so you don't have to.</p>
+            </div>
+          </div>
+          <div class="why-feature reveal-up delay-1">
+            <div class="why-feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C4922A" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+            </div>
+            <div>
+              <h3>End-to-End Solution</h3>
+              <p>Data processing, printing, inserting, and mailing — all under one roof. Fewer vendors, fewer hand-offs, fewer errors.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════ TESTIMONIALS ═══════════ -->
+  <section class="testimonials section" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">Client Voices</div>
+        <h2 class="section-title reveal-up" id="testimonials-heading">
+          What Our Clients <em>Say</em>
+        </h2>
+      </div>
+
+      <div class="testimonial-slider" aria-live="polite">
+        <div class="testimonial-track" id="testimonial-track">
+
+          <blockquote class="testimonial-card">
+            <div class="testimonial-quote-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M8 16c0-4.4 3.6-8 8-8v4c-2.2 0-4 1.8-4 4v2h4v8H8V16zm16 0c0-4.4 3.6-8 8-8v4c-2.2 0-4 1.8-4 4v2h4v8h-8V16z" fill="#C4922A" opacity="0.3"/></svg>
+            </div>
+            <p class="testimonial-text">"We've been sending our mortgage statement runs to Triangle Systems for over a decade. Their accuracy is exceptional — we've never had a mismatch issue. And when we need a quick turnaround, they make it happen without complaint."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true"><span>MR</span></div>
+              <div>
+                <cite class="testimonial-name">Michael R.</cite>
+                <span class="testimonial-role">VP of Operations, Community Mortgage Bank</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <div class="testimonial-quote-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M8 16c0-4.4 3.6-8 8-8v4c-2.2 0-4 1.8-4 4v2h4v8H8V16zm16 0c0-4.4 3.6-8 8-8v4c-2.2 0-4 1.8-4 4v2h4v8h-8V16z" fill="#C4922A" opacity="0.3"/></svg>
+            </div>
+            <p class="testimonial-text">"Triangle Systems handles our annual privacy notice mailings and quarterly statements. The process is seamless — we submit our data, they handle everything else, and our members receive clean, professional-looking mail on time every cycle."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true"><span>ST</span></div>
+              <div>
+                <cite class="testimonial-name">Sandra T.</cite>
+                <span class="testimonial-role">Operations Manager, Tri-State Federal Credit Union</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <div class="testimonial-quote-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M8 16c0-4.4 3.6-8 8-8v4c-2.2 0-4 1.8-4 4v2h4v8H8V16zm16 0c0-4.4 3.6-8 8-8v4c-2.2 0-4 1.8-4 4v2h4v8h-8V16z" fill="#C4922A" opacity="0.3"/></svg>
+            </div>
+            <p class="testimonial-text">"What sets Triangle apart is that they actually pick up the phone and know who you are. In an industry where you can feel like just a file number, that personal relationship makes all the difference. Excellent quality, reliable delivery."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true"><span>JL</span></div>
+              <div>
+                <cite class="testimonial-name">James L.</cite>
+                <span class="testimonial-role">Finance Director, Allegheny Property Management</span>
+              </div>
+            </footer>
+          </blockquote>
+
+        </div>
+        <div class="testimonial-nav" aria-label="Testimonial navigation">
+          <button class="testimonial-prev" aria-label="Previous testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          </button>
+          <div class="testimonial-dots" role="tablist" aria-label="Testimonials">
+            <button class="testimonial-dot active" aria-label="Testimonial 1" aria-selected="true"></button>
+            <button class="testimonial-dot" aria-label="Testimonial 2" aria-selected="false"></button>
+            <button class="testimonial-dot" aria-label="Testimonial 3" aria-selected="false"></button>
+          </div>
+          <button class="testimonial-next" aria-label="Next testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ FAQ ════════════ -->
+  <section class="faq section" aria-labelledby="faq-heading">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">Common Questions</div>
+        <h2 class="section-title reveal-up" id="faq-heading">
+          Frequently Asked <em>Questions</em>
+        </h2>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-list">
+
+          <details class="faq-item reveal-up">
+            <summary class="faq-question">
+              <span>What types of financial documents do you specialize in?</span>
+              <span class="faq-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Triangle Systems specializes in coupon payment books (mortgage, installment, HOA), billing statements (line of credit, mortgage, consumer loan), MICR check printing, and annual compliance mailings (privacy notices, regulatory disclosures). We've been serving the financial community since 1975 and understand the unique accuracy and compliance requirements of these document types.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal-up delay-1">
+            <summary class="faq-question">
+              <span>How do I securely submit data for printing?</span>
+              <span class="faq-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-answer">
+              <p>We provide secure, encrypted file transfer capabilities for submitting your data. Our team will work with you to establish a transfer method compatible with your systems and security requirements. We accept all standard data formats and work with your existing workflows to minimize disruption to your operations.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal-up">
+            <summary class="faq-question">
+              <span>What is MICR printing and why does my institution need it?</span>
+              <span class="faq-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-answer">
+              <p>MICR (Magnetic Ink Character Recognition) printing uses special magnetic ink to print the routing and account numbers on the bottom of checks. This allows check processing equipment at banks and the Federal Reserve to read and verify the information automatically. MICR printing is required for all checks to be accepted for processing — our MICR printing meets all ABA and Federal Reserve specification requirements.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal-up delay-1">
+            <summary class="faq-question">
+              <span>How quickly can you turn around a large print job?</span>
+              <span class="faq-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Our high-speed Xerox laser printing systems produce over 24,000 pages per hour, giving us the capacity to handle very large jobs quickly. Turnaround time depends on job specifications, inserting complexity, and current schedule. Contact us to discuss your specific timeline requirements — we'll work with you to meet your deadlines.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal-up">
+            <summary class="faq-question">
+              <span>Do you handle the mailing and postage?</span>
+              <span class="faq-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes — we provide complete end-to-end mailing services. After printing and inserting, we presort your mail for postal optimization (which can reduce your postage costs), apply USPS Intelligent Mail barcodes, and make a direct drop to USPS. You don't have to touch a thing from the moment you submit your data to the moment your mail is delivered.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal-up delay-1">
+            <summary class="faq-question">
+              <span>Are there minimum order quantities?</span>
+              <span class="faq-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-answer">
+              <p>We work with both large and small institutions and have designed our operations to serve jobs of varying sizes. We believe every client deserves exceptional service regardless of volume. Contact us to discuss your specific needs and we'll let you know what works best for your situation.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal-up">
+            <summary class="faq-question">
+              <span>How is my clients' financial data kept secure?</span>
+              <span class="faq-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Security is at the core of everything we do. We operate as a fully-equipped data processing center with strict data security protocols. Your clients' information is treated with the highest level of confidentiality. We're happy to discuss our specific security practices when you contact us.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal-up delay-1">
+            <summary class="faq-question">
+              <span>How do I request a quote?</span>
+              <span class="faq-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Fill out the contact form below or call us directly at (412) 937-9656 during our business hours (Monday–Friday, 8:00 AM–4:30 PM). Tell us about your document type, estimated volume, and any timeline requirements, and we'll prepare a detailed quote for your review.</p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ CTA BAND ═══════════ -->
+  <section class="cta-band" aria-labelledby="cta-heading">
+    <div class="cta-band-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="cta-band-content">
+        <div class="section-label reveal-up" style="color:#C4922A;">Ready to Work Together?</div>
+        <h2 class="cta-band-title reveal-up" id="cta-heading">
+          Start Your Next Print Job<br>with Pittsburgh's Best.
+        </h2>
+        <p class="cta-band-sub reveal-up">
+          Join the financial institutions across Western Pennsylvania that trust Triangle Systems with their most important documents.
+        </p>
+        <div class="cta-band-actions reveal-up">
+          <a href="#contact" class="btn btn-gold btn-lg magnetic">
+            <span>Request a Quote</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="tel:4129379656" class="btn btn-outline-white btn-lg magnetic">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.12 1.27a2 2 0 012-2.17h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 6.91a16 16 0 006 6l.27-.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <span>(412) 937-9656</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════ CONTACT ════════════ -->
+  <section class="contact section" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <div class="section-label reveal-up">Get in Touch</div>
+          <h2 class="section-title reveal-up" id="contact-heading">
+            Let's Talk About<br><em>Your Next Project</em>
+          </h2>
+          <p class="contact-body reveal-up">
+            Ready to get started or have questions? Reach out — our team is here to discuss your printing and mailing needs and put together a detailed quote.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-detail reveal-up">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C4922A" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.12 1.27a2 2 0 012-2.17h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 6.91a16 16 0 006 6l.27-.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <span class="contact-detail-label">Phone</span>
+                <a href="tel:4129379656" class="contact-detail-value">(412) 937-9656</a>
+              </div>
+            </div>
+
+            <div class="contact-detail reveal-up delay-1">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C4922A" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="contact-detail-label">Address</span>
+                <address class="contact-detail-value" style="font-style:normal;">
+                  300 Bilmar Drive, Suite 100<br>Pittsburgh, PA 15205
+                </address>
+              </div>
+            </div>
+
+            <div class="contact-detail reveal-up delay-2">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C4922A" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <span class="contact-detail-label">Business Hours</span>
+                <div class="contact-detail-value">
+                  <div class="hours-row"><span>Monday – Friday</span><span>8:00 AM – 4:30 PM</span></div>
+                  <div class="hours-row closed"><span>Saturday – Sunday</span><span>Closed</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal-up">
+          <form class="contact-form" id="contact-form" novalidate aria-label="Contact form">
+            <h3 class="contact-form-title">Request a Quote</h3>
+
+            <div class="form-row">
+              <div class="form-field">
+                <input type="text" id="fname" name="fname" required autocomplete="given-name" placeholder=" " />
+                <label for="fname">First Name</label>
+                <div class="form-line"></div>
+              </div>
+              <div class="form-field">
+                <input type="text" id="lname" name="lname" required autocomplete="family-name" placeholder=" " />
+                <label for="lname">Last Name</label>
+                <div class="form-line"></div>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <input type="text" id="company" name="company" required autocomplete="organization" placeholder=" " />
+              <label for="company">Institution / Company Name</label>
+              <div class="form-line"></div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <input type="email" id="email" name="email" required autocomplete="email" placeholder=" " />
+                <label for="email">Email Address</label>
+                <div class="form-line"></div>
+              </div>
+              <div class="form-field">
+                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder=" " />
+                <label for="phone">Phone Number</label>
+                <div class="form-line"></div>
+              </div>
+            </div>
+
+            <div class="form-field form-select-wrap">
+              <select id="service" name="service" required>
+                <option value="" disabled selected></option>
+                <option value="coupon-books">Coupon Payment Books</option>
+                <option value="billing-statements">Billing Statements</option>
+                <option value="micr-printing">MICR Check Printing</option>
+                <option value="privacy-notices">Privacy Notice Mailings</option>
+                <option value="intelligent-inserting">Intelligent Inserting</option>
+                <option value="mail-production">Mail Production</option>
+                <option value="multiple">Multiple Services</option>
+                <option value="other">Other / Not Sure</option>
+              </select>
+              <label for="service">Service of Interest</label>
+              <div class="form-line"></div>
+              <svg class="select-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
+
+            <div class="form-field">
+              <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+              <label for="message">Tell us about your project</label>
+              <div class="form-line"></div>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-full btn-lg magnetic" id="submit-btn">
+              <span class="btn-text">Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              <span class="btn-loading" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+              </span>
+            </button>
+
+            <p class="form-note">We'll respond within one business day. For urgent requests, please call us directly at (412) 937-9656.</p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════ FOOTER ════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo" aria-label="Triangle Systems Home">
+            <svg width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <polygon points="24,4 44,42 4,42" stroke="#C4922A" stroke-width="2" fill="none"/>
+              <polygon points="24,14 36,38 12,38" fill="#C4922A" opacity="0.2"/>
+            </svg>
+            <div>
+              <span class="footer-name">Triangle Systems</span>
+              <span class="footer-est">Est. 1975</span>
+            </div>
+          </a>
+          <p class="footer-desc">Pittsburgh's trusted financial document printing and mail production partner for over five decades. Precision. Reliability. Service.</p>
+          <div class="footer-contact-quick">
+            <a href="tel:4129379656" class="footer-phone-link">(412) 937-9656</a>
+            <span class="footer-divider" aria-hidden="true">·</span>
+            <span>Mon–Fri 8 AM–4:30 PM</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links" role="list">
+            <li><a href="#services">Coupon Payment Books</a></li>
+            <li><a href="#services">Billing Statements</a></li>
+            <li><a href="#services">MICR Check Printing</a></li>
+            <li><a href="#services">Privacy Notice Mailings</a></li>
+            <li><a href="#services">Intelligent Inserting</a></li>
+            <li><a href="#services">Mail Production</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links" role="list">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#industries">Industries</a></li>
+            <li><a href="#process">Our Process</a></li>
+            <li><a href="#portfolio">Our Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#contact">Request a Quote</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Contact</h4>
+          <address class="footer-address">
+            <p>300 Bilmar Drive, Suite 100</p>
+            <p>Pittsburgh, PA 15205</p>
+            <a href="tel:4129379656">(412) 937-9656</a>
+            <p class="footer-hours">
+              <strong>Mon–Fri:</strong> 8:00 AM – 4:30 PM<br>
+              <strong>Sat–Sun:</strong> Closed
+            </p>
+          </address>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Triangle Systems, Inc. All rights reserved.</p>
+        <p class="footer-bottom-right">300 Bilmar Drive, Pittsburgh, PA 15205</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
